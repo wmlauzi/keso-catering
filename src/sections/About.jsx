@@ -1,4 +1,4 @@
-import kesoTeamImage from "../assets/Keso-team.png";
+import kesoTeamImage from "../assets/keso-team.png";
 
 const coreValues = [
   "Professionalism",
@@ -12,33 +12,30 @@ export default function About() {
     <section id="about" className="bg-white py-16 lg:py-24">
       <div className="mx-auto flex max-w-7xl flex-col gap-8 px-5 lg:gap-10 lg:px-12">
         <div className="grid gap-8 md:grid-cols-12 md:items-center lg:gap-10">
-          <div className="md:col-span-7">
-            <img
-              src={kesoTeamImage}
-              alt="KESO team in uniform with cleaning equipment"
-              className="h-auto w-full rounded-lg object-contain"
-            />
+          <div className="max-w-3xl md:col-span-6">
+            <div className="flex flex-col gap-4">
+              <p className="text-[13px] font-semibold uppercase tracking-[0.12em] text-[#5A5E6A]">
+                Established 2023 · Blantyre, Malawi
+              </p>
+              <h2 className="font-[Manrope] text-[28px] font-bold leading-[34px] tracking-[-0.4px] text-[#20242E] md:text-[34px] md:leading-[42px] lg:text-[38px] lg:leading-[46px] lg:tracking-[-0.75px]">
+                About KESO
+              </h2>
+              <p className="text-base leading-[26px] text-[#5A5E6A] lg:text-lg lg:leading-7">
+                KESO CLEANERS &amp; CATERING SERVICES is a Malawian-owned
+                company established in 2023. We provide professional cleaning
+                and catering services in Blantyre, Malawi. As a team-focused
+                company, we work to understand customers&apos; needs and meet
+                their requirements through satisfactory service.
+              </p>
+            </div>
           </div>
 
-          <div className="max-w-3xl md:col-span-5">
-          <div className="flex flex-col gap-4">
-            <p className="text-[13px] font-semibold uppercase tracking-[0.12em] text-[#5A5E6A]">
-              Established 2023 · Blantyre, Malawi
-            </p>
-            <h2 className="font-[Manrope] text-[28px] font-bold leading-[34px] tracking-[-0.4px] text-[#20242E] md:text-[34px] md:leading-[42px] lg:text-[38px] lg:leading-[46px] lg:tracking-[-0.75px]">
-              About KESO
-            </h2>
-            <h3 className="font-[Manrope] text-lg font-semibold leading-[26px] tracking-[-0.2px] text-[#20242E] lg:text-[22px] lg:leading-[30px]">
-              The People Behind KESO
-            </h3>
-            <p className="text-base leading-[26px] text-[#5A5E6A] lg:text-lg lg:leading-7">
-              KESO CLEANERS &amp; CATERING SERVICES is a Malawian-owned company
-              established in 2023. We provide professional cleaning and
-              catering services in Blantyre, Malawi. As a team-focused company,
-              we work to understand customers&apos; needs and meet their
-              requirements through satisfactory service.
-            </p>
-          </div>
+          <div className="overflow-hidden rounded-md border border-[#E0E2E6] md:col-span-6">
+            <img
+              src={kesoTeamImage}
+              alt="KESO Cleaners and Catering Services team in Blantyre"
+              className="aspect-[5/6] w-full object-cover"
+            />
           </div>
         </div>
 

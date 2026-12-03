@@ -2,13 +2,9 @@
 import Navbar from "./components/Navbar";
 import Hero from "./sections/Hero";
 import Services from "./sections/Services";
-import Cleaning from "./sections/Cleaning";
-import Catering from "./sections/Catering";
 import About from "./sections/About";
 import WhyChooseUs from "./sections/WhyChooseUs";
-import Gallery from "./sections/Gallery";
-import QuoteForm from "./sections/QuoteForm";
-import FAQs from "./sections/FAQs";
+import ServiceStandards from "./sections/ServiceStandards";
 import Contact from "./sections/Contact";
 import Footer from "./sections/Footer";
 
@@ -19,13 +15,9 @@ function App() {
       <main>
         <Hero />
         <Services />
-        <Cleaning />
-        <Catering />
         <About />
         <WhyChooseUs />
-        <Gallery />
-        <QuoteForm />
-        <FAQs />
+        <ServiceStandards />
         <Contact />
       </main>
       <Footer />

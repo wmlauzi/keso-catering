@@ -1,29 +1,12 @@
 import { Mail, MapPin, Phone } from "lucide-react";
 
-const quickLinks = [
+const footerLinks = [
   ["Home", "#home"],
-  ["Services", "#services"],
-  ["About Us", "#about"],
-  ["Gallery", "#gallery"],
-  ["FAQs", "#faq"],
-  ["Contact", "#contact"],
-  ["Request a Quote", "#quote"],
-];
-
-const cleaningLinks = [
-  "Housekeeping",
-  "Office Cleaning",
-  "Expert Gardening",
-  "Fabric and Upholstery Cleaning",
-  "End-of-Tenancy Cleaning",
-];
-
-const cateringLinks = [
-  "Buffet Arrangements",
-  "Packed Meals",
-  "Office Meal Deliveries",
-  "Party Meal Catering",
-  "Wedding Meal Catering",
+  ["Our Services", "#services"],
+  ["About KESO", "#about"],
+  ["Why Choose KESO", "#why"],
+  ["Service Standards", "#standards"],
+  ["Contact Us", "#contact"],
 ];
 
 const footerLinkClass =
@@ -31,13 +14,13 @@ const footerLinkClass =
 
 export default function Footer() {
   return (
-    <footer className="bg-[#20242E] px-5 pb-8 pt-12 text-white lg:px-12 lg:pb-10 lg:pt-16">
+    <footer className="bg-[#20242E] px-5 pb-[calc(6rem+env(safe-area-inset-bottom,0px))] pt-14 text-white sm:pb-8 lg:px-12 lg:pb-10 lg:pt-20">
       <div className="mx-auto max-w-7xl">
-        <div className="grid grid-cols-2 gap-x-6 gap-y-8 border-b border-[#2C303B] pb-8 sm:grid-cols-6 lg:grid-cols-12 lg:gap-8 lg:pb-10">
-          <div className="col-span-2 flex flex-col gap-3 sm:col-span-6 lg:col-span-4 lg:pr-4">
+        <div className="grid gap-10 border-b border-[#3B3F48] pb-8 md:grid-cols-2 lg:grid-cols-12 lg:gap-8 lg:pb-10">
+          <div className="flex flex-col gap-3 md:col-span-2 lg:col-span-5 lg:pr-8">
             <a
               href="#home"
-              className="inline-flex w-fit items-center gap-3 rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F9BC06]"
+              className="inline-flex w-fit items-center rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F9BC06]"
             >
               <img
                 src="/assets/brand/logos/keso-horizontal-white.svg"
@@ -56,13 +39,13 @@ export default function Footer() {
 
           <nav
             aria-label="Footer navigation"
-            className="col-span-1 flex flex-col gap-3 sm:col-span-2 lg:col-span-2"
+            className="flex flex-col gap-3 lg:col-span-3"
           >
             <h2 className="text-[13px] font-semibold uppercase tracking-[0.12em] text-white">
-              Navigation
+              Explore
             </h2>
-            <ul className="flex flex-col gap-1">
-              {quickLinks.map(([label, href]) => (
+            <ul className="grid grid-cols-2 gap-x-5 gap-y-1">
+              {footerLinks.map(([label, href]) => (
                 <li key={href}>
                   <a className={footerLinkClass} href={href}>
                     {label}
@@ -72,45 +55,9 @@ export default function Footer() {
             </ul>
           </nav>
 
-          <nav
-            aria-label="Cleaning services"
-            className="col-span-1 flex flex-col gap-3 sm:col-span-2 lg:col-span-2"
-          >
+          <div className="flex flex-col gap-3 lg:col-span-4">
             <h2 className="text-[13px] font-semibold uppercase tracking-[0.12em] text-white">
-              Cleaning Services
-            </h2>
-            <ul className="flex flex-col gap-1">
-              {cleaningLinks.map((service) => (
-                <li key={service}>
-                  <a className={footerLinkClass} href="#cleaning">
-                    {service}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </nav>
-
-          <nav
-            aria-label="Catering services"
-            className="col-span-1 flex flex-col gap-3 sm:col-span-2 lg:col-span-2"
-          >
-            <h2 className="text-[13px] font-semibold uppercase tracking-[0.12em] text-white">
-              Catering Services
-            </h2>
-            <ul className="flex flex-col gap-1">
-              {cateringLinks.map((service) => (
-                <li key={service}>
-                  <a className={footerLinkClass} href="#catering">
-                    {service}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </nav>
-
-          <div className="col-span-2 flex flex-col gap-3 sm:col-span-3 lg:col-span-2">
-            <h2 className="text-[13px] font-semibold uppercase tracking-[0.12em] text-white">
-              Contact
+              Contact KESO
             </h2>
             <ul className="flex flex-col gap-2">
               <li>
@@ -160,12 +107,7 @@ export default function Footer() {
             © {new Date().getFullYear()} KESO CLEANERS &amp; CATERING
             SERVICES. All rights reserved.
           </p>
-          <a
-            href="#home"
-            className="w-fit rounded-sm hover:text-[#F9BC06] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F9BC06]"
-          >
-            Back to top
-          </a>
+          <p>Blantyre, Malawi</p>
         </div>
       </div>
     </footer>
