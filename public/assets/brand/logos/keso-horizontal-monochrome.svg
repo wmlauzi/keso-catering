@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="64" viewBox="0 0 270 64">
+  <g fill="#000000" aria-hidden="true">
+    <rect x="0" y="0" width="18" height="64" />
+    <polygon points="42,0 64,0 36,28 24,28 24,18" />
+    <polygon points="24,36 36,36 64,64 42,64 24,46" />
+  </g>
+  <g fill="#000000" font-family="Manrope, sans-serif">
+    <text x="76" y="34" font-size="42" font-weight="800" letter-spacing="5.88">KESO</text>
+    <text x="76" y="52" font-size="9" font-weight="600" letter-spacing="1.62">CLEANERS &amp; CATERING SERVICES</text>
+  </g>
+</svg>
