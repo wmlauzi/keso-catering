@@ -2,7 +2,7 @@ import { ArrowRight, MessageCircle } from "lucide-react";
 import cateringImage from "../assets/catering_services.png";
 import cleaningImage from "../assets/keso-cleaning-hero.png";
 
-export default function Hero() {
+const whatsappMessage = "Hello KESO Cleaning & Catering, I found your website and would like to make an enquiry. Please share more information about your services.";\nconst whatsappUrl = `https://wa.me/265885706875?text=${encodeURIComponent(whatsappMessage)}`;\n\nexport default function Hero() {
   return (
     <section
       id="home"
@@ -26,7 +26,7 @@ export default function Hero() {
               className="max-w-[920px] text-balance text-[38px] font-semibold leading-[1.04] sm:text-[48px] md:text-[56px] lg:text-[64px]"
             >
               Book Exceptional Cleaning &amp; Catering Services in Blantyre
-              Today..
+              Today.
             </h1>
 
             <h2 className="max-w-[700px] text-balance font-[Manrope] text-lg font-medium leading-7 text-white sm:text-xl md:text-2xl">
@@ -47,7 +47,7 @@ export default function Hero() {
               </a>
 
               <a
-                href="https://wa.me/265885706875"
+                href={whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-sm bg-[#1FAD53] px-6 py-3 text-[15px] font-semibold text-[#002109] transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1FAD53] focus-visible:ring-offset-2 focus-visible:ring-offset-[#20242E] sm:w-auto"
