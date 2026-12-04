@@ -23,7 +23,7 @@ const contactMethods = [
   {
     label: "WhatsApp",
     detail: "Chat with our team",
-    href: "https://wa.me/265885706875",
+    href: "https://wa.me/265885706875?text=Hello%20KESO%20Cleaning%20%26%20Catering%2C%0A%0AI%20found%20your%20website%20and%20I'm%20interested%20in%20your%20services.%20I%20would%20like%20to%20make%20an%20enquiry%20and%20get%20more%20information.%0A%0APlease%20assist%20me.%0A%0AThank%20you.",
     icon: MessageCircle,
     external: true,
   },
