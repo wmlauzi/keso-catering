@@ -1,8 +1,8 @@
 const reasons = [
   {
     number: "01",
-    title: "Malawian-owned",
-    text: "KESO is a local company established in 2023 and based in Blantyre.",
+    title: "Established in 2023",
+    text: "KESO is based in Blantyre, Malawi, providing cleaning and catering services.",
   },
   {
     number: "02",
@@ -33,8 +33,7 @@ export default function WhyChooseUs() {
             </h2>
           </div>
           <p className="max-w-[52ch] text-sm leading-[22px] text-[#C9CCD3] sm:text-base sm:leading-[26px]">
-            A Malawian-owned company providing cleaning and catering services
-            in Blantyre.
+            Cleaning and catering services based in Blantyre, Malawi.
           </p>
         </div>
 
