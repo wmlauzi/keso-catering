@@ -1,5 +1,4 @@
-
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { ArrowRight, Menu, MessageCircle, Phone, X } from "lucide-react";
 
 const links = [
@@ -10,7 +9,6 @@ const links = [
   ["Standards", "#standards"],
   ["Contact", "#contact"],
 ];
-
 
 const whatsappMessage =
   "Hello KESO Cleaning & Catering, I found your website and would like to make an enquiry. Please share more information about your services.";
@@ -52,6 +50,17 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
   const closeMenu = () => setOpen(false);
 
+  useEffect(() => {
+    if (!open) return undefined;
+
+    const handleKeyDown = (event) => {
+      if (event.key === "Escape") closeMenu();
+    };
+
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [open]);
+
   return (
     <>
       <header className="sticky top-0 z-40 w-full border-b border-[#E0E2E6] bg-white/95 text-[#20242E]">
@@ -61,11 +70,12 @@ export default function Navbar() {
         >
           <a
             href="#home"
+            onClick={closeMenu}
             className="inline-flex shrink-0 items-center gap-2.5 rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F9BC06] lg:gap-3"
           >
             <img
               src="/assets/brand/logos/keso-horizontal-primary.svg"
-              alt="KESO Cleaners & Catering Services"
+              alt="KESO Cleaning & Catering"
               className="h-auto w-[140px] max-[360px]:w-[120px] lg:w-[190px]"
             />
           </a>
@@ -127,6 +137,7 @@ export default function Navbar() {
         <nav
           id="mobile-nav-panel"
           aria-label="Mobile navigation"
+          aria-hidden={!open}
           className={`${open ? "flex" : "hidden"} flex-col gap-4 overflow-y-auto border-t border-[#E0E2E6] bg-white px-5 py-6 xl:hidden`}
         >
           {links.map(([label, href]) => (
@@ -144,14 +155,8 @@ export default function Navbar() {
             aria-label="Contact actions"
             className="grid grid-cols-2 gap-2 border-t border-[#E0E2E6] pt-4"
           >
-            <RequestQuoteLink
-              onClick={closeMenu}
-              className={mobileQuoteClass}
-            />
-            <WhatsAppLink
-              onClick={closeMenu}
-              className={mobileWhatsappClass}
-            />
+            <RequestQuoteLink onClick={closeMenu} className={mobileQuoteClass} />
+            <WhatsAppLink onClick={closeMenu} className={mobileWhatsappClass} />
           </div>
         </nav>
       </header>
