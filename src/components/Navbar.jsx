@@ -6,7 +6,7 @@ const links = [
   ["Home", "#home"],
   ["Services", "#services"],
   ["About KESO", "#about"],
-  ["Why KESO", "#why"],
+  ["Why Choose Us", "#why"],
   ["Standards", "#standards"],
   ["Contact", "#contact"],
 ];
