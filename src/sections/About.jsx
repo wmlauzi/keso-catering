@@ -1,4 +1,4 @@
-import kesoTeamImage from "../assets/Keso_team.webp";
+import kesoTeamImage from "../assets/Keso-team.webp";
 
 const coreValues = [
   "Professionalism",
