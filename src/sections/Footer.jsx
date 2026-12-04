@@ -29,7 +29,7 @@ export default function Footer() {
             >
               <img
                 src="/assets/brand/logos/keso-horizontal-white.svg"
-                alt="KESO Cleaners & Catering Services"
+                alt="KESO Cleaning & Catering"
                 className="h-auto w-[210px]"
               />
             </a>
@@ -37,8 +37,8 @@ export default function Footer() {
               Services Beyond Your Expectations.
             </p>
             <p className="max-w-[42ch] text-sm leading-[22px] text-[#C9CCD3]">
-              A Malawian-owned company established in 2023, providing
-              professional cleaning and catering services in Blantyre.
+              Established in 2023, KESO provides cleaning and catering
+              services in Blantyre, Malawi.
             </p>
           </div>
 
@@ -109,8 +109,8 @@ export default function Footer() {
 
         <div className="flex flex-col gap-3 pt-6 text-sm text-[#C9CCD3] sm:flex-row sm:items-center sm:justify-between">
           <p>
-            © {new Date().getFullYear()} KESO CLEANERS &amp; CATERING
-            SERVICES. All rights reserved.
+            © {new Date().getFullYear()} KESO Cleaning &amp; Catering. All
+            rights reserved.
           </p>
           <p>Blantyre, Malawi</p>
         </div>

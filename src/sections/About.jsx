@@ -21,10 +21,9 @@ export default function About() {
                 About KESO
               </h2>
               <p className="text-base leading-[26px] text-[#5A5E6A] lg:text-lg lg:leading-7">
-                KESO CLEANERS &amp; CATERING SERVICES is a Malawian-owned
-                company established in 2023. We provide professional cleaning
-                and catering services in Blantyre, Malawi. As a team-focused
-                company, we work to understand customers&apos; needs and meet
+                KESO Cleaning &amp; Catering is a company established in 2023
+                and based in Blantyre, Malawi. We provide cleaning and catering
+                services, working to understand customers&apos; needs and meet
                 their requirements through satisfactory service.
               </p>
             </div>
@@ -33,7 +32,9 @@ export default function About() {
           <div className="overflow-hidden rounded-md border border-[#E0E2E6] md:col-span-6">
             <img
               src={kesoTeamImage}
-              alt="KESO Cleaners and Catering Services team in Blantyre"
+              alt="KESO Cleaning & Catering team"
+              loading="lazy"
+              decoding="async"
               className="aspect-[5/6] w-full object-cover"
             />
           </div>
