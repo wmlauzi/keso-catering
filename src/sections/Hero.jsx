@@ -1,6 +1,6 @@
 import { ArrowRight, MessageCircle } from "lucide-react";
-import cateringImage from "../assets/catering_services.png";
-import cleaningImage from "../assets/keso-cleaning-hero.png";
+import cateringImage from "../assets/catering_services.webp";
+import cleaningImage from "../assets/keso-cleaning-hero.webp";
 
 export default function Hero() {
   return (
