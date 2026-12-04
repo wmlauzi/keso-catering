@@ -43,7 +43,7 @@ const whatsappMessage = "Hello KESO Cleaning & Catering, I found your website an
                 href="#contact"
                 className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-sm bg-[#F9BC06] px-6 py-3 text-[15px] font-semibold text-[#20242E] transition-colors hover:bg-[#D1A010] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F9BC06] focus-visible:ring-offset-2 focus-visible:ring-offset-[#20242E] sm:w-auto"
               >
-                Request a Quote <ArrowRight size={18} aria-hidden="true" />
+                Contact Us <ArrowRight size={18} aria-hidden="true" />
               </a>
 
               <a
