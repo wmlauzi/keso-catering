@@ -24,7 +24,7 @@ const mobileWhatsappClass =
 function RequestQuoteLink({ className, onClick }) {
   return (
     <a href="#contact" onClick={onClick} className={className}>
-      Request a Quote <ArrowRight size={16} aria-hidden="true" />
+      Contact Us <ArrowRight size={16} aria-hidden="true" />
     </a>
   );
 }
@@ -91,7 +91,7 @@ export default function Navbar() {
               href="#contact"
               className={`${headerActionClass} hidden bg-[#F9BC06] text-[#20242E] hover:bg-[#D1A010] focus-visible:ring-[#20242E] sm:inline-flex`}
             >
-              Request a Quote <ArrowRight size={16} aria-hidden="true" />
+              Contact Us <ArrowRight size={16} aria-hidden="true" />
             </a>
             <a
               href={whatsappUrl}
