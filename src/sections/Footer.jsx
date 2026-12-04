@@ -1,6 +1,6 @@
 import { Mail, MapPin, Phone } from "lucide-react";
 
-const footerLinks = [
+const whatsappMessage = "Hello KESO Cleaning & Catering, I found your website and would like to make an enquiry. Please share more information about your services.";\nconst whatsappUrl = `https://wa.me/265885706875?text=${encodeURIComponent(whatsappMessage)}`;\n\nconst footerLinks = [
   ["Home", "#home"],
   ["Our Services", "#services"],
   ["About KESO", "#about"],
@@ -80,7 +80,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="https://wa.me/265885706875"
+                  href={whatsappUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className={`inline-flex items-center gap-2 ${footerLinkClass}`}
