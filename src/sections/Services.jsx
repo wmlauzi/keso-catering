@@ -7,6 +7,23 @@ const serviceDivisions = [
     name: "Cleaning Services",
     description:
       "Reliable cleaning solutions that help create clean, comfortable and welcoming spaces.",
+    images: [
+      {
+        src: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=900&q=80",
+        alt: "Professional cleaner carrying out housekeeping duties",
+        label: "Housekeeping",
+      },
+      {
+        src: "https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=900&q=80",
+        alt: "Cleaning equipment prepared for a professional cleaning job",
+        label: "Cleaning Equipment",
+      },
+      {
+        src: "https://images.unsplash.com/photo-1603712725038-e9334ae8f39f?auto=format&fit=crop&w=900&q=80",
+        alt: "Professional cleaning of an indoor space",
+        label: "Deep Cleaning",
+      },
+    ],
     services: [
       {
         title: "Housekeeping",
@@ -121,6 +138,26 @@ export default function Services() {
                   {division.number}
                 </span>
               </div>
+
+              {division.images && (
+                <div className="my-6 grid grid-cols-3 gap-2 sm:gap-3">
+                  {division.images.map((image) => (
+                    <figure key={image.label} className="min-w-0">
+                      <div className="aspect-[4/3] overflow-hidden bg-[#E8EAEE]">
+                        <img
+                          src={image.src}
+                          alt={image.alt}
+                          loading="lazy"
+                          className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+                        />
+                      </div>
+                      <figcaption className="mt-2 text-[11px] font-medium leading-4 text-[#5A5E6A] sm:text-xs">
+                        {image.label}
+                      </figcaption>
+                    </figure>
+                  ))}
+                </div>
+              )}
 
               <ul className="flex-1 divide-y divide-[#E0E2E6]">
                 {division.services.map((service) => (
