@@ -1,4 +1,7 @@
 import { ArrowRight } from "lucide-react";
+import cleaning1 from "../assets/cleaning-1.jpg";
+import cleaning2 from "../assets/cleaning-2.jpg";
+import cleaning3 from "../assets/cleaning-3.jpg";
 
 const serviceDivisions = [
   {
@@ -9,17 +12,17 @@ const serviceDivisions = [
       "Reliable cleaning solutions that help create clean, comfortable and welcoming spaces.",
     images: [
       {
-        src: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=900&q=80",
+        src: cleaning1,
         alt: "Professional cleaner carrying out housekeeping duties",
         label: "Housekeeping",
       },
       {
-        src: "https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=900&q=80",
+        src: cleaning2,
         alt: "Cleaning equipment prepared for a professional cleaning job",
         label: "Cleaning Equipment",
       },
       {
-        src: "https://images.unsplash.com/photo-1603712725038-e9334ae8f39f?auto=format&fit=crop&w=900&q=80",
+        src: cleaning3,
         alt: "Professional cleaning of an indoor space",
         label: "Deep Cleaning",
       },
