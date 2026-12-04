@@ -11,7 +11,7 @@ const links = [
   ["Contact", "#contact"],
 ];
 
-const whatsappUrl = "https://wa.me/265885706875";
+const whatsappMessage = "Hello KESO Cleaning & Catering, I found your website and would like to make an enquiry. Please share more information about your services.";\nconst whatsappUrl = `https://wa.me/265885706875?text=${encodeURIComponent(whatsappMessage)}`;
 const headerActionClass =
   "min-h-10 items-center justify-center gap-2 whitespace-nowrap rounded-sm px-3 py-2 text-[13px] font-semibold leading-[18px] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 xl:min-h-11 xl:px-4 xl:text-sm";
 const callActionClass =
@@ -24,7 +24,7 @@ const mobileWhatsappClass =
 function RequestQuoteLink({ className, onClick }) {
   return (
     <a href="#contact" onClick={onClick} className={className}>
-      Request a Quote <ArrowRight size={16} aria-hidden="true" />
+      Contact Us <ArrowRight size={16} aria-hidden="true" />
     </a>
   );
 }
@@ -91,7 +91,7 @@ export default function Navbar() {
               href="#contact"
               className={`${headerActionClass} hidden bg-[#F9BC06] text-[#20242E] hover:bg-[#D1A010] focus-visible:ring-[#20242E] sm:inline-flex`}
             >
-              Request a Quote <ArrowRight size={16} aria-hidden="true" />
+              Contact Us <ArrowRight size={16} aria-hidden="true" />
             </a>
             <a
               href={whatsappUrl}
@@ -158,8 +158,10 @@ export default function Navbar() {
           aria-label="Quick contact actions"
           className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-2 gap-2 border-t border-[#E0E2E6] bg-white/95 p-3 pb-[calc(0.75rem+env(safe-area-inset-bottom,0px))] shadow-[0_-8px_24px_rgba(32,36,46,0.14)] sm:hidden"
         >
-          <RequestQuoteLink className={mobileQuoteClass} />
           <WhatsAppLink className={mobileWhatsappClass} />
+          <a href="tel:+265885706875" className={mobileQuoteClass}>
+            <Phone size={18} aria-hidden="true" /> Call Us
+          </a>
         </div>
       )}
     </>

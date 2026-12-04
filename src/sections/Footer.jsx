@@ -1,10 +1,15 @@
 import { Mail, MapPin, Phone } from "lucide-react";
 
+const whatsappMessage =
+  "Hello KESO Cleaning & Catering, I found your website and would like to make an enquiry. Please share more information about your services.";
+
+const whatsappUrl = `https://wa.me/265885706875?text=${encodeURIComponent(whatsappMessage)}`;
+
 const footerLinks = [
   ["Home", "#home"],
   ["Our Services", "#services"],
   ["About KESO", "#about"],
-  ["Why Choose KESO", "#why"],
+  ["Why Choose Us", "#why"],
   ["Service Standards", "#standards"],
   ["Contact Us", "#contact"],
 ];
@@ -80,7 +85,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="https://wa.me/265885706875"
+                  href={whatsappUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className={`inline-flex items-center gap-2 ${footerLinkClass}`}
