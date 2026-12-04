@@ -2,7 +2,12 @@ import { ArrowRight, MessageCircle } from "lucide-react";
 import cateringImage from "../assets/catering_services.png";
 import cleaningImage from "../assets/keso-cleaning-hero.png";
 
-const whatsappMessage = "Hello KESO Cleaning & Catering, I found your website and would like to make an enquiry. Please share more information about your services.";\nconst whatsappUrl = `https://wa.me/265885706875?text=${encodeURIComponent(whatsappMessage)}`;\n\nexport default function Hero() {
+const whatsappMessage =
+  "Hello KESO Cleaning & Catering, I found your website and would like to make an enquiry. Please share more information about your services.";
+
+const whatsappUrl = `https://wa.me/265885706875?text=${encodeURIComponent(whatsappMessage)}`;
+
+export default function Hero() {
   return (
     <section
       id="home"
