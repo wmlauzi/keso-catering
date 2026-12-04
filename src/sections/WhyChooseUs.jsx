@@ -26,10 +26,10 @@ export default function WhyChooseUs() {
         <div className="flex flex-col gap-3 border-b border-[#3B3F48] pb-6 lg:flex-row lg:items-end lg:justify-between lg:gap-8 lg:pb-8">
           <div className="flex flex-col gap-2">
             <p className="text-[13px] font-semibold uppercase tracking-[0.12em] text-[#F9BC06]">
-              Why KESO
+              Why Choose Us
             </p>
             <h2 className="font-[Manrope] text-[28px] font-bold leading-[34px] tracking-[-0.4px] text-white md:text-[34px] md:leading-[42px] lg:text-[38px] lg:leading-[46px] lg:tracking-[-0.75px]">
-              Why Choose KESO?
+              Why Choose Us
             </h2>
           </div>
           <p className="max-w-[52ch] text-sm leading-[22px] text-[#C9CCD3] sm:text-base sm:leading-[26px]">

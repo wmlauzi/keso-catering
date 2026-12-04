@@ -1,4 +1,7 @@
 import { ArrowRight } from "lucide-react";
+import cleaning1 from "../assets/cleaning-1.jpg";
+import cleaning2 from "../assets/cleaning-2.jpg";
+import cleaning3 from "../assets/cleaning-3.jpg";
 
 const serviceDivisions = [
   {
@@ -7,6 +10,23 @@ const serviceDivisions = [
     name: "Cleaning Services",
     description:
       "Reliable cleaning solutions that help create clean, comfortable and welcoming spaces.",
+    images: [
+      {
+        src: cleaning1,
+        alt: "Professional cleaner carrying out housekeeping duties",
+        label: "Housekeeping",
+      },
+      {
+        src: cleaning2,
+        alt: "Cleaning equipment prepared for a professional cleaning job",
+        label: "Cleaning Equipment",
+      },
+      {
+        src: cleaning3,
+        alt: "Professional cleaning of an indoor space",
+        label: "Deep Cleaning",
+      },
+    ],
     services: [
       {
         title: "Housekeeping",
@@ -121,6 +141,26 @@ export default function Services() {
                   {division.number}
                 </span>
               </div>
+
+              {division.images && (
+                <div className="my-6 grid grid-cols-3 gap-2 sm:gap-3">
+                  {division.images.map((image) => (
+                    <figure key={image.label} className="min-w-0">
+                      <div className="aspect-[4/3] overflow-hidden bg-[#E8EAEE]">
+                        <img
+                          src={image.src}
+                          alt={image.alt}
+                          loading="lazy"
+                          className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+                        />
+                      </div>
+                      <figcaption className="mt-2 text-[11px] font-medium leading-4 text-[#5A5E6A] sm:text-xs">
+                        {image.label}
+                      </figcaption>
+                    </figure>
+                  ))}
+                </div>
+              )}
 
               <ul className="flex-1 divide-y divide-[#E0E2E6]">
                 {division.services.map((service) => (
