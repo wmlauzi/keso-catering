@@ -4,7 +4,7 @@ const footerLinks = [
   ["Home", "#home"],
   ["Our Services", "#services"],
   ["About KESO", "#about"],
-  ["Why Choose KESO", "#why"],
+  ["Why Choose Us", "#why"],
   ["Service Standards", "#standards"],
   ["Contact Us", "#contact"],
 ];
