@@ -11,7 +11,11 @@ const links = [
   ["Contact", "#contact"],
 ];
 
-const whatsappMessage = "Hello KESO Cleaning & Catering, I found your website and would like to make an enquiry. Please share more information about your services.";\nconst whatsappUrl = `https://wa.me/265885706875?text=${encodeURIComponent(whatsappMessage)}`;
+
+const whatsappMessage =
+  "Hello KESO Cleaning & Catering, I found your website and would like to make an enquiry. Please share more information about your services.";
+
+const whatsappUrl = `https://wa.me/265885706875?text=${encodeURIComponent(whatsappMessage)}`;
 const headerActionClass =
   "min-h-10 items-center justify-center gap-2 whitespace-nowrap rounded-sm px-3 py-2 text-[13px] font-semibold leading-[18px] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 xl:min-h-11 xl:px-4 xl:text-sm";
 const callActionClass =

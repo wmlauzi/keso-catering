@@ -176,7 +176,10 @@ export default function Services() {
               </ul>
 
               <a
-                href={`https://wa.me/265885706875?text=${encodeURIComponent(`Hello KESO Cleaning & Catering, I am interested in your ${division.name.toLowerCase()}. Please share more information and a quotation.`)}`}\n                target="_blank"\n                rel="noopener noreferrer"
+           
+  href={`https://wa.me/265885706875?text=${encodeURIComponent(`Hello KESO Cleaning & Catering, I am interested in your ${division.name.toLowerCase()}. Please share more information and a quotation.`)}`}
+  target="_blank"
+  rel="noopener noreferrer"
                 className="mt-3 inline-flex min-h-11 w-fit items-center gap-2 border-b-2 border-[#F9BC06] pb-1 text-[15px] font-semibold text-[#20242E] transition-colors hover:text-[#8A6800] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F9BC06]"
               >
                 Enquire about {division.name.replace(" Services", "")}
