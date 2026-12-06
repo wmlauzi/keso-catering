@@ -1,7 +1,6 @@
 
 import { ArrowRight, MessageCircle } from "lucide-react";
-import cateringImage from "../assets/catering_services.webp";
-import cleaningImage from "../assets/keso-cleaning-hero.webp";
+import cleaningImage from "../assets/keso-background.webp";
 
 const whatsappMessage =
   "Hello KESO Cleaning & Catering, I found your website and would like to make an enquiry. Please share more information about your services.";
@@ -15,12 +14,10 @@ export default function Hero() {
       className="relative isolate overflow-hidden bg-[#20242E] text-white"
       style={{
         "--hero-cleaning-image": `url("${cleaningImage}")`,
-        "--hero-catering-image": `url("${cateringImage}")`,
       }}
     >
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0">
         <div className="hero-photo-cleaning" />
-        <div className="hero-photo-catering" />
         <div className="hero-photo-overlay" />
       </div>
 

@@ -92,94 +92,30 @@ header,
   background-color: rgba(255, 255, 255, 0.95);
 }
 
-.hero-photo-cleaning,
-.hero-photo-catering {
+.hero-photo-cleaning {
   position: absolute;
-  top: 0;
-  bottom: 0;
+  inset: 0;
+  background-image: var(--hero-cleaning-image);
+  background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
-}
-
-.hero-photo-cleaning {
-  left: 0;
-  width: 54%;
-  background-image: var(--hero-cleaning-image);
-  background-position: right center;
-}
-
-.hero-photo-catering {
-  right: 0;
-  width: 54%;
-  background-image: var(--hero-catering-image);
-  background-position: center 10%;
-  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 15%);
-  mask-image: linear-gradient(90deg, transparent 0%, #000 15%);
 }
 
 .hero-photo-overlay {
   position: absolute;
   inset: 0;
-  background: rgba(32, 36, 46, 0.62);
+  background: rgba(32, 36, 46, 0.52);
 }
 
 @media (max-width: 1023px) {
   .hero-photo-cleaning {
-    background-position: right center;
+    background-position: 30% center;
   }
 }
 
 @media (max-width: 639px) {
   .hero-photo-cleaning {
-    right: 0;
-    bottom: auto;
-    width: 100%;
-    height: 54%;
-    background-position: 65% 35%;
-  }
-
-  .hero-photo-catering {
-    top: 46%;
-    right: 0;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 54%;
-    background-position: center 5%;
-    -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 18%);
-    mask-image: linear-gradient(180deg, transparent 0%, #000 18%);
-  }
-}
-
-/* Keep both hero photos visible if gradient masks are unsupported. */
-@supports not (mask-image: linear-gradient(90deg, transparent, #000)) {
-  @supports not (-webkit-mask-image: linear-gradient(90deg, transparent, #000)) {
-    .hero-photo-cleaning {
-      width: 50%;
-    }
-
-    .hero-photo-catering {
-      width: 50%;
-      -webkit-mask-image: none;
-      mask-image: none;
-    }
-  }
-}
-
-@media (max-width: 639px) {
-  @supports not (mask-image: linear-gradient(90deg, transparent, #000)) {
-    @supports not (-webkit-mask-image: linear-gradient(90deg, transparent, #000)) {
-      .hero-photo-cleaning {
-        width: 100%;
-        height: 50%;
-      }
-
-      .hero-photo-catering {
-        top: 50%;
-        width: 100%;
-        height: 50%;
-      }
-    }
+    background-position: 20% center;
   }
 }
 
