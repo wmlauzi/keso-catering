@@ -33,6 +33,8 @@ export default function About() {
             <img
               src={kesoTeamImage}
               alt="KESO Cleaning & Catering team"
+              width={940}
+              height={746}
               loading="lazy"
               decoding="async"
               className="aspect-[5/6] w-full object-cover"

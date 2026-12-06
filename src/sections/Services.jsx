@@ -13,16 +13,22 @@ const serviceDivisions = [
     images: [
       {
         src: cleaning1,
+        width: 1536,
+        height: 2048,
         alt: "Professional cleaner carrying out housekeeping duties",
         label: "Housekeeping",
       },
       {
         src: cleaning2,
+        width: 2048,
+        height: 1536,
         alt: "Cleaning equipment prepared for a professional cleaning job",
         label: "Cleaning Equipment",
       },
       {
         src: cleaning3,
+        width: 1536,
+        height: 2048,
         alt: "Professional cleaning of an indoor space",
         label: "Deep Cleaning",
       },
@@ -146,10 +152,12 @@ export default function Services() {
                 <div className="my-6 grid grid-cols-3 gap-2 sm:gap-3">
                   {division.images.map((image) => (
                     <figure key={image.label} className="min-w-0">
-                      <div className="aspect-[4/3] overflow-hidden bg-[#E8EAEE]">
+                      <div className="service-image-frame aspect-[4/3] overflow-hidden bg-[#E8EAEE]">
                         <img
                           src={image.src}
                           alt={image.alt}
+                          width={image.width}
+                          height={image.height}
                           loading="lazy"
                           className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
                         />

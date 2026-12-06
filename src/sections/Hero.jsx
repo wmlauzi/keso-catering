@@ -16,7 +16,10 @@ export default function Hero() {
         "--hero-cleaning-image": `url("${cleaningImage}")`,
       }}
     >
-      <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 z-0 hero-background-layer"
+      >
         <div className="hero-photo-cleaning" />
         <div className="hero-photo-overlay" />
       </div>

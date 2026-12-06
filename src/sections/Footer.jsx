@@ -19,7 +19,7 @@ const footerLinkClass =
 
 export default function Footer() {
   return (
-    <footer className="bg-[#20242E] px-5 pb-[calc(6rem+env(safe-area-inset-bottom,0px))] pt-14 text-white sm:pb-8 lg:px-12 lg:pb-10 lg:pt-20">
+    <footer className="site-footer bg-[#20242E] px-5 pb-[calc(6rem+env(safe-area-inset-bottom,0px))] pt-14 text-white sm:pb-8 lg:px-12 lg:pb-10 lg:pt-20">
       <div className="mx-auto max-w-7xl">
         <div className="grid gap-10 border-b border-[#3B3F48] pb-8 md:grid-cols-2 lg:grid-cols-12 lg:gap-8 lg:pb-10">
           <div className="flex flex-col gap-3 md:col-span-2 lg:col-span-5 lg:pr-8">
